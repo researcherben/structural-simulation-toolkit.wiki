@@ -1,0 +1,17 @@
+Welcome to the wiki that provides an example of curated resources for the Structural Simulation Toolkit.
+
+* https://github.com/sstsimulator/sst-core -- the central codebase necessary for other aspects
+* https://github.com/sstsimulator/sst-elements -- a collection of computer hardware simulators for memory, networking, CPUs, etc
+
+## Tutorials
+* https://github.com/sstsimulator/sst-tutorials
+* https://github.com/researcherben/structural-simulation-toolkit -- tutorials
+* https://github.com/lpsmodsim/examples -- tutorials
+
+## documentation
+* https://sst-simulator.org/sst-website/
+* https://sst-simulator.org/SSTPages/SSTTopDocDeveloperInfo/
+* https://sst-simulator.org/SSTPages/SSTDeveloperSSTForNewbies/
+
+## Articles
+* https://www.osti.gov/biblio/1513506
