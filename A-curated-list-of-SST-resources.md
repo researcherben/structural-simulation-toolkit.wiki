@@ -9,9 +9,15 @@ Welcome to the wiki that provides an example of curated resources for the Struct
 * https://github.com/lpsmodsim/examples -- tutorials
 
 ## documentation
-* https://sst-simulator.org/sst-website/
+* http://sst-simulator.org/sst-website/
 * https://sst-simulator.org/SSTPages/SSTTopDocDeveloperInfo/
 * https://sst-simulator.org/SSTPages/SSTDeveloperSSTForNewbies/
+* http://sst-simulator.org/SSTPages/SSTMainDocumentation/
+* https://sst-simulator.org/SSTPages/SSTDeveloperCreateYourOwnElement/
+* https://sst-simulator.org/SSTPages/SSTDeveloperIntegrateYourElementWithSST/
+* https://sst-simulator.org/SSTPages/SSTDeveloper10dot0PythonModule/
+* https://sst-simulator.org/SSTPages/SSTDeveloperElementSummaryInfo/
+
 
 ## Articles
-* https://www.osti.gov/biblio/1513506
+* https://www.osti.gov/biblio/1513506 - https://www.osti.gov/servlets/purl/1513506
