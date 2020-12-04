@@ -7,6 +7,7 @@ Welcome to the wiki that provides an example of curated resources for the Struct
 * https://github.com/sstsimulator/sst-tutorials
 * https://github.com/researcherben/structural-simulation-toolkit -- tutorials
 * https://github.com/lpsmodsim/examples -- tutorials
+* https://github.com/gvoskuilen/sst-elements/tree/ex_update
 
 ## documentation
 * http://sst-simulator.org/sst-website/
