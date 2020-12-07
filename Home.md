@@ -7,7 +7,7 @@ See [a list of resources](https://github.com/researcherben/structural-simulation
 Do not assume novices understand DES. Provide links to references. 
 * https://en.wikipedia.org/wiki/Discrete-event_simulation
 * https://en.wikipedia.org/wiki/DEVS
-** "Formal Framework for Discrete-Event Simulation" https://hal.archives-ouvertes.fr/hal-01562929/document
+   * "Formal Framework for Discrete-Event Simulation" https://hal.archives-ouvertes.fr/hal-01562929/document
 * "Practical Process Simulation: Using Object-Oriented Techniques and C++" by Jose M. Garrido (Artech House, 1999)
 * "Theory Of Modeling And Simulation" by Bernard P. Zeigler, Alexandre Muzy, and Ermesto Kofman. 3rd Ed. Academic Press, 2018.
 
