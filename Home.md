@@ -4,9 +4,9 @@ See [a list of resources](https://github.com/researcherben/structural-simulation
 
 # suggested aspects to include in documentation
 
-* how to run SST inside container (Docker, Singularity). _available in this repo_
-* how to use MPI with SST. _available in this repo_
-* how to integrate Python functions with C++. _in progress in this repo_
+* how to run SST inside container (Docker, Singularity). _Available in this repo_
+* how to use MPI with SST. _Available in this repo_
+* how to integrate Python functions with C++. _In progress in this repo_
 
 ## Suggested tutorials for discrete event simulation (DES); does not exist for SST yet
 
