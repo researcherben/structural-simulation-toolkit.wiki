@@ -7,8 +7,9 @@ See [a list of resources](https://github.com/researcherben/structural-simulation
 Do not assume novices understand DES. Provide links to references. 
 * https://en.wikipedia.org/wiki/Discrete-event_simulation
 * https://en.wikipedia.org/wiki/DEVS
+** "Formal Framework for Discrete-Event Simulation" https://hal.archives-ouvertes.fr/hal-01562929/document
 * "Practical Process Simulation: Using Object-Oriented Techniques and C++" by Jose M. Garrido (Artech House, 1999)
-* "Theory Of Modelling And Simulation" by Bernard P. Zeigler, Alexandre Muzy, and Ermesto Kofman. 3rd Ed. Academic Press, 2018.
+* "Theory Of Modeling And Simulation" by Bernard P. Zeigler, Alexandre Muzy, and Ermesto Kofman. 3rd Ed. Academic Press, 2018.
 
 Domains that share the DES label but are not in scope for SST: [hospital simulations](https://www.ncbi.nlm.nih.gov/books/NBK293948/); person-in-the-loop, e.g., military training in aviation.
 
@@ -26,6 +27,8 @@ See also https://en.wikipedia.org/wiki/List_of_discrete_event_simulation_softwar
 * how to integrate Python functions with C++. _In progress in this repo_
 
 ## DES-specific jargon vs SST-specific jargon
+
+* A "referent" is the thing being simulated.
 
 * components are connected to other components via links
 * components are connected to a link via a port
