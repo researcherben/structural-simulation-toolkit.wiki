@@ -2,8 +2,13 @@ The purpose of SST is to provide a framework for discrete event simulation (DES)
 
 See [a list of resources](https://github.com/researcherben/structural-simulation-toolkit/wiki/A-curated-list-of-SST-resources)
 
+# suggested aspects to include in documentation
 
-# Tutorials for discrete event simulation (DES)
+* how to run SST inside container (Docker, Singularity). 
+* how to use MPI with SST
+* how to integrate Python functions with C++
+
+## Suggested tutorials for discrete event simulation (DES); does not exist for SST yet
 
 Do not assume novices understand DES. Provide links to references
 
