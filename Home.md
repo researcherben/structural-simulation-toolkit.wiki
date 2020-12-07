@@ -27,8 +27,15 @@ See also https://en.wikipedia.org/wiki/List_of_discrete_event_simulation_softwar
 
 ## DES-specific jargon vs SST-specific jargon
 
+* components are connected to other components via links
+* components are connected to a link via a port
+* composition of components and links is implemented in a "project driver file"
+* a "project driver file" is a Python file that specifies the links and components used in a simulation
+* Messages transmitted among components in SST are labeled as "events". 
+* events are transmitted between components via links 
 * each component in SST is assigned a clock rate.  On each clock tick, the clock event handler is called.
-* Messages transmitted among components in SST are labeled as "events". The components can exchange messages every clock step, and execute an action as appropriate
+
+The components can exchange messages every clock step, and execute an action as appropriate
 
 ## Suggested tutorials for discrete event simulation (DES); does not exist for SST yet
 
