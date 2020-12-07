@@ -2,18 +2,39 @@ The purpose of SST is to provide a framework for discrete event simulation (DES)
 
 See [a list of resources](https://github.com/researcherben/structural-simulation-toolkit/wiki/A-curated-list-of-SST-resources)
 
-# suggested aspects to include in documentation
+# suggested aspects to include in SST documentation
 
+Do not assume novices understand DES. Provide links to references. 
+* https://en.wikipedia.org/wiki/Discrete-event_simulation
+* https://en.wikipedia.org/wiki/DEVS
+* "Practical Process Simulation: Using Object-Oriented Techniques and C++" by Jose M. Garrido (Artech House, 1999)
+* "Theory Of Modelling And Simulation" by Bernard P. Zeigler, Alexandre Muzy, and Ermesto Kofman. 3rd Ed. Academic Press, 2018.
+
+Domains that share the DES label but are not in scope for SST: [hospital simulations](https://www.ncbi.nlm.nih.gov/books/NBK293948/); person-in-the-loop, e.g., military training in aviation.
+
+## Alternative DES frameworks and how SST is different
+
+Often DES simulators are focused on a specific problem or domain. SST is not. Also, SST supports distributed computation using MPI.
+* https://en.wikipedia.org/wiki/SimPy
+* https://www.nsnam.org/docs/models/html/distributed.html
+See also https://en.wikipedia.org/wiki/List_of_discrete_event_simulation_software
+
+## SST-specific capabilities to include in documentation
 * how to run SST inside container (Docker, Singularity). _Available in this repo_
 * how to use MPI with SST. _Available in this repo_
 * how to integrate Python functions with C++. _In progress in this repo_
 
-## Suggested tutorials for discrete event simulation (DES); does not exist for SST yet
+## DES-specific jargon vs SST-specific jargon
 
-Do not assume novices understand DES. Provide links to references
+* each component in SST is assigned a clock rate.  On each clock tick, the clock event handler is called.
+* Messages transmitted among components in SST are labeled as "events". The components can exchange messages every clock step, and execute an action as appropriate
+
+## Suggested tutorials for discrete event simulation (DES); does not exist for SST yet
 
 Aggregation of examples that could be implemented using SST
 * buses, bus stops, routes, passengers
+* elevators - https://www.mathworks.com/videos/understanding-discrete-event-simulation-part-1-what-is-discrete-event-simulation--1494873178760.html
+* carwash
 * Omnet has a tic-toc demo that builds in complexity; see https://docs.omnetpp.org/tutorials/tictoc/
 * SimPy has a set of tutorials including carwash; see https://simpy.readthedocs.io/en/latest/examples/index.html
 * traffic signals, e.g., stop light; see https://ieeexplore.ieee.org/document/6632548
