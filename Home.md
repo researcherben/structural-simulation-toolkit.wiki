@@ -28,8 +28,11 @@ See also https://en.wikipedia.org/wiki/List_of_discrete_event_simulation_softwar
 
 ## DES-specific jargon vs SST-specific jargon
 
+DES-specific jargon
 * A "referent" is the thing being simulated.
 
+
+SST-specific jargon
 * components are connected to other components via links
 * components are connected to a link via a port
 * composition of components and links is implemented in a "project driver file"
