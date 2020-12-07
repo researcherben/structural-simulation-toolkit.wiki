@@ -3,3 +3,12 @@ The purpose of SST is to provide a framework for discrete event simulation (DES)
 See [a list of resources](https://github.com/researcherben/structural-simulation-toolkit/wiki/A-curated-list-of-SST-resources)
 
 
+# Tutorials for discrete event simulation (DES)
+
+Do not assume novices understand DES. Provide links to references
+
+Aggregation of examples that could be implemented using SST
+* buses, bus stops, routes, passengers
+* Omnet has a tic-toc demo that builds in complexity; see https://docs.omnetpp.org/tutorials/tictoc/
+* SimPy has a set of tutorials including carwash; see https://simpy.readthedocs.io/en/latest/examples/index.html
+* traffic signals, e.g., stop light; see https://ieeexplore.ieee.org/document/6632548
