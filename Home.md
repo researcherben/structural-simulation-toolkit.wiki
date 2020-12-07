@@ -43,12 +43,14 @@ SST-specific jargon
 
 The components can exchange messages every clock step, and execute an action as appropriate
 
-## Suggested tutorials for discrete event simulation (DES); does not exist for SST yet
+## Suggested tutorials for discrete event simulation (DES)
+
+These do not exist for SST yet unless stated otherwise
 
 Aggregation of examples that could be implemented using SST
 * buses, bus stops, routes, passengers
 * elevators - https://www.mathworks.com/videos/understanding-discrete-event-simulation-part-1-what-is-discrete-event-simulation--1494873178760.html
-* carwash
+* carwash - https://github.com/lpsmodsim/examples/tree/master/carWash
 * Omnet has a tic-toc demo that builds in complexity; see https://docs.omnetpp.org/tutorials/tictoc/
 * SimPy has a set of tutorials including carwash; see https://simpy.readthedocs.io/en/latest/examples/index.html
 * traffic signals, e.g., stop light; see https://ieeexplore.ieee.org/document/6632548
