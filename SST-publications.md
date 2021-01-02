@@ -28,10 +28,12 @@ https://dl.acm.org/doi/pdf/10.1145/3357526.3357571
 
 "Optical interconnects for extreme scale computing systems"  
 Sbastien Rumley, Meisam  Bahadori, Robert  Polster, S. D. Hammond, David M Calhoun profile, Ke  Wen, Arun F Rodrigues, Keren  Bergman  
+2017  
 https://doi.org/10.1145/3132402.3132422   
 https://dl.acm.org/doi/pdf/10.1145/3132402.3132422
 
 
 "Performance Analysis for Using Non-Volatile Memory DIMMs: Opportunities and Challenges"  
 Amro Awad, S. D. Hammond, Clayton  Hughes, Arun F Rodrigues, Scott K Hemmert, Robert Hoekstra  
+2017   
 https://doi.org/10.1145/3132402.3132422
