@@ -10,8 +10,7 @@ R  Risen,
 Jonathan Cook, 
 Paul  Rosenfeld, 
 Elliott  Cooper-Balis, 
-Bruce Jacob
-
+Bruce Jacob  
 https://doi.org/10.1145/1964218.1964225  
 2011  
 https://www.dcs.warwick.ac.uk/~sdh/pmbs10/pmbs10/Workshop_Programme_files/sst.pdf  
@@ -25,3 +24,7 @@ Gwendolyn R Voskuilen
 2019  
 https://doi.org/10.1145/3357526.3357571  
 https://dl.acm.org/doi/pdf/10.1145/3357526.3357571
+
+"Optical interconnects for extreme scale computing systems"  
+Sbastien Rumley, Meisam  Bahadori, Robert  Polster, S. D. Hammond, David M Calhoun profile, Ke  Wen, Arun F Rodrigues, Keren  Bergman  
+https://dl.acm.org/doi/pdf/10.1145/3132402.3132422
