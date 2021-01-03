@@ -12,7 +12,7 @@ Do not assume novices understand DES. Provide links to references.
 * "Practical Process Simulation: Using Object-Oriented Techniques and C++" by Jose M. Garrido (Artech House, 1999)
 * "Theory Of Modeling And Simulation" by Bernard P. Zeigler, Alexandre Muzy, and Ermesto Kofman. 3rd Ed. Academic Press, 2018.
 
-Domains that share the DES label but are not in scope for SST: [hospital simulations](https://www.ncbi.nlm.nih.gov/books/NBK293948/); person-in-the-loop, e.g., military training in aviation.
+Domains that share the DES label but are not in scope for SST because they feature person-in-the-loop: [hospital simulations](https://www.ncbi.nlm.nih.gov/books/NBK293948/) and military training in aviation.
 
 ## Alternative DES frameworks and how SST is different
 
