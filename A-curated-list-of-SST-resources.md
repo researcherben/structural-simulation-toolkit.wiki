@@ -5,9 +5,11 @@ Welcome to the wiki that provides an example of curated resources for the Struct
 
 ## Tutorials
 * https://github.com/sstsimulator/sst-tutorials
+* https://sst-simulator.org/SSTPages/SSTTopDocTutorial/
 * https://github.com/researcherben/structural-simulation-toolkit -- tutorials
 * https://github.com/lpsmodsim/examples -- tutorials
 * https://github.com/gvoskuilen/sst-elements/tree/ex_update
+* https://www.osti.gov/biblio/1513506 aka https://www.osti.gov/servlets/purl/1513506
 
 ## documentation
 * http://sst-simulator.org/sst-website/
@@ -19,6 +21,3 @@ Welcome to the wiki that provides an example of curated resources for the Struct
 * https://sst-simulator.org/SSTPages/SSTDeveloper10dot0PythonModule/
 * https://sst-simulator.org/SSTPages/SSTDeveloperElementSummaryInfo/
 
-
-## Articles
-* https://www.osti.gov/biblio/1513506 - https://www.osti.gov/servlets/purl/1513506
