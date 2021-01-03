@@ -16,7 +16,9 @@ Domains that share the DES label but are not in scope for SST because they featu
 
 ## Alternative DES frameworks and how SST is different
 
-Often DES simulators are focused on a specific problem or domain. SST is not. Also, SST supports distributed computation using MPI.
+SST as a framework for DES simulators is not focused on a specific problem or domain. Also, SST supports distributed computation using MPI.
+
+Other DES software:
 * https://en.wikipedia.org/wiki/SimPy
 * https://www.nsnam.org/docs/models/html/distributed.html
 
