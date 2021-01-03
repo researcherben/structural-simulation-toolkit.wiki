@@ -1,3 +1,5 @@
+See [https://sst-simulator.org/SSTPages/SSTTopDocPublications/](https://sst-simulator.org/SSTPages/SSTTopDocPublications/)
+
 "The structural simulation toolkit"
 Authors: 
 Arun F Rodrigues, 
