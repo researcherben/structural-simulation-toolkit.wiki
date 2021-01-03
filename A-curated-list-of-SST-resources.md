@@ -15,9 +15,11 @@ Welcome to the wiki that provides an example of curated resources for the Struct
 * http://sst-simulator.org/sst-website/
 * https://sst-simulator.org/SSTPages/SSTTopDocDeveloperInfo/
 * https://sst-simulator.org/SSTPages/SSTDeveloperSSTForNewbies/
+* https://sst-simulator.org/SSTPages/SSTUserPythonFileFormat/
 * http://sst-simulator.org/SSTPages/SSTMainDocumentation/
 * https://sst-simulator.org/SSTPages/SSTDeveloperCreateYourOwnElement/
 * https://sst-simulator.org/SSTPages/SSTDeveloperIntegrateYourElementWithSST/
 * https://sst-simulator.org/SSTPages/SSTDeveloper10dot0PythonModule/
 * https://sst-simulator.org/SSTPages/SSTDeveloperElementSummaryInfo/
-
+* [latest Doxygen](https://sst-simulator.org/SSTDoxygen/Latest/html/)
+* [SST Developer FAQ](https://sst-simulator.org/SSTPages/SSTDeveloperSSTQuestionsAndAnswers/)
