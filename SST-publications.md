@@ -29,7 +29,7 @@ https://dl.acm.org/doi/pdf/10.1145/3357526.3357571
 
 
 "Optical interconnects for extreme scale computing systems"  
-Sbastien Rumley, Meisam  Bahadori, Robert  Polster, S. D. Hammond, David M Calhoun profile, Ke  Wen, Arun F Rodrigues, Keren  Bergman  
+Sbastien Rumley, Meisam  Bahadori, Robert  Polster, S. D. Hammond, David M Calhoun, Ke  Wen, Arun F Rodrigues, Keren  Bergman  
 2017  
 https://doi.org/10.1145/3132402.3132422   
 https://dl.acm.org/doi/pdf/10.1145/3132402.3132422
