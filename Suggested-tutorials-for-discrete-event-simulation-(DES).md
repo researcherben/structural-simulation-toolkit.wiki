@@ -16,3 +16,5 @@ Aggregation of examples that could be implemented using SST
     * https://github.com/lpsmodsim/examples/tree/master/carWash
     * SimPy has a set of tutorials including carwash; see https://simpy.readthedocs.io/en/latest/examples/index.html
 * Omnet has a tic-toc demo that builds in complexity; see https://docs.omnetpp.org/tutorials/tictoc/
+* Assemblies of components. Example: cars on roads within a neighborhood, cars on roads between neighborhoods, cars on roads between cities and between states. 
+  * _why_: introduce abstractions, ability to alter fidelity by swapping out a subgraph of component/links for a single component.
