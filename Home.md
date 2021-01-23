@@ -2,7 +2,7 @@ The purpose of SST is to provide a framework for discrete event simulation (DES)
 
 See [a list of resources](https://github.com/researcherben/structural-simulation-toolkit/wiki/A-curated-list-of-SST-resources) for SST
 
-# suggested aspects to include in SST documentation
+# suggested information to include in SST documentation
 
 Do not assume novices understand DES. Provide links to references. 
 * https://en.wikipedia.org/wiki/Discrete-event_simulation
