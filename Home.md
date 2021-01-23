@@ -51,6 +51,7 @@ The components can exchange messages every clock step, and execute an action as 
 These do not exist for SST yet unless stated otherwise
 
 Aggregation of examples that could be implemented using SST
+* Dining Philosophers - contention and concurrency - https://www.mathworks.com/help/simevents/ug/dining-philosophers-problem.html
 * buses, bus stops, routes, passengers
 * elevators - https://www.mathworks.com/videos/understanding-discrete-event-simulation-part-1-what-is-discrete-event-simulation--1494873178760.html
 * carwash - https://github.com/lpsmodsim/examples/tree/master/carWash
