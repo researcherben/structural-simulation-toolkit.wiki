@@ -19,7 +19,8 @@ Domains that share the DES label but are not in scope for SST because they featu
 SST as a framework for DES simulators is not focused on a specific problem or domain. Also, SST supports distributed computation using MPI.
 
 Other DES software:
-* https://en.wikipedia.org/wiki/SimPy
+* Python - https://en.wikipedia.org/wiki/SimPy and https://www.researchgate.net/publication/322949363_Discrete_Event_Simulation_It's_Easy_with_SimPy
+* R - https://rdrr.io/cran/simmer/
 * https://www.nsnam.org/docs/models/html/distributed.html
 
 See also https://en.wikipedia.org/wiki/List_of_discrete_event_simulation_software
