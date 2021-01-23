@@ -28,7 +28,7 @@ See also https://en.wikipedia.org/wiki/List_of_discrete_event_simulation_softwar
 ## SST-specific capabilities to include in documentation
 * how to run SST inside container (Docker, Singularity). _Available in this repo_
 * how to use MPI with SST. _Available in this repo_
-* how to integrate Python functions with C++. _In progress in this repo_
+* how to integrate Python functions with C++ using pybind11. _In progress in this repo_
 
 ## DES-specific jargon vs SST-specific jargon
 
