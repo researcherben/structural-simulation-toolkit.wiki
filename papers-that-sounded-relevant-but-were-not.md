@@ -10,3 +10,8 @@ Range of fidelity is Petri nets to 3D animated scenes.
 B. Falkenhainer, Kenneth D. Forbus  1991  
 notes: focused on a query system that returns a model of the minimum fidelity to address the question.Probably motivated by limited compute power.   
 Software written in Lisp  
+
+
+"Parallel discrete event simulation"  
+Fujimoto, 1990  
+https://dl.acm.org/doi/10.1145/84537.84545  
