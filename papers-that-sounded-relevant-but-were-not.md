@@ -1,0 +1,12 @@
+"The role of process abstraction in simulation"   
+Fishwick, 1988  
+https://ieeexplore.ieee.org/document/87052  
+notes:  
+Results building on Fishwick's 1986 PhD dissertation, a Lisp program that can dynamically alter the simulation fidelity.  
+Range of fidelity is Petri nets to 3D animated scenes.
+
+
+"Compositional modeling: finding the right model for the job"  
+B. Falkenhainer, Kenneth D. Forbus  1991  
+notes: focused on a query system that returns a model of the minimum fidelity to address the question.Probably motivated by limited compute power.   
+Software written in Lisp  
