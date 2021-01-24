@@ -16,3 +16,7 @@ Software written in Lisp
 Fujimoto, 1990  
 https://dl.acm.org/doi/10.1145/84537.84545  
 notes: a good summary of the design choices/constraints facing developers of parallel DES. Not applicable to SST users and developers since the design choices have already been made and implemented in SST. 
+
+
+["Reasoning About Assumptions in Graphs of Models"](https://www.qrg.northwestern.edu/papers/Files/qr-workshops/QR89/Addanki_1989_Reasoning_About_Assumptions.pdf)  
+Sanjaya Addanki, Roberto Cremonini, J. Scott Penberthy 1989
