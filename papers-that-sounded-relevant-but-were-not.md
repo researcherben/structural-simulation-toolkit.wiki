@@ -15,3 +15,4 @@ Software written in Lisp
 "Parallel discrete event simulation"  
 Fujimoto, 1990  
 https://dl.acm.org/doi/10.1145/84537.84545  
+notes: a good summary of the design choices/constraints facing developers of parallel DES. Not applicable to SST users and developers since the design choices have already been made and implemented in SST. 
