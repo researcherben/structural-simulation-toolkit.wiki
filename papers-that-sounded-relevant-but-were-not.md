@@ -1,3 +1,10 @@
+These DES lecture notes from "Foundations and Methods of stochastic simulation" are too academic and too high-level. 
+http://users.iems.northwestern.edu/~nelsonb/IEMS435/Chapter1-2-3.pdf  
+Chapter 9: Simulation for Research   
+http://users.iems.northwestern.edu/~nelsonb/IEMS435/Chapter9.pdf
+
+
+
 "The role of process abstraction in simulation"   
 Fishwick, 1988  
 https://ieeexplore.ieee.org/document/87052  
